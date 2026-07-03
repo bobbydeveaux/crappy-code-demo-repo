@@ -58,7 +58,7 @@ test: ## Run backend pytest + frontend test suite.
 		echo "  (backend not installed — skipping pytest)"; \
 	fi
 	@if [ -d "$(FRONTEND_DIR)" ] && [ -d "$(FRONTEND_DIR)/node_modules" ]; then \
-		cd "$(FRONTEND_DIR)" && $(NPM) test -- --watch=false; \
+		cd "$(FRONTEND_DIR)" && $(NPM) test; \
 	else \
 		echo "  (frontend not installed — skipping npm test)"; \
 	fi

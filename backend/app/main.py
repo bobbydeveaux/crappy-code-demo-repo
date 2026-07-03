@@ -6,6 +6,6 @@ app = FastAPI(title="demo-api", version="0.0.0")
 
 
 @app.get("/health")
-async def health() -> dict[str, str]:
+def health() -> dict[str, str]:
     """Liveness probe."""
     return {"status": "ok"}
